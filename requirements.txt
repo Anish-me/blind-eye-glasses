@@ -1,0 +1,8 @@
+opencv-python
+cvzone
+ultralytics
+pyttsx3
+Pillow
+numpy
+python-dotenv
+google-generativeai
